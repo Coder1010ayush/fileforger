@@ -1,0 +1,15 @@
+{
+  "name": "FileForge",
+  "version": "1.0.0",
+  "description": "A terminal-based file viewer",
+  "features": [
+    "Multi-tab interface",
+    "JSON viewer",
+    "CSV support",
+    "Markdown preview"
+  ],
+  "author": {
+    "name": "ayush",
+    "email": "test@example.com"
+  }
+}

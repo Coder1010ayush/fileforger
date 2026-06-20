@@ -1,0 +1,6 @@
+ID,Name,Email,Department,Salary,Status
+1,John Doe,john.doe@example.com,Engineering,85000,Active
+2,Jane Smith,jane.smith@example.com,Marketing,72000,Active
+3,Bob Johnson,bob.j@example.com,Sales,68000,Inactive
+4,Alice Williams,alice.w@example.com,Engineering,92000,Active
+5,Charlie Brown,charlie.b@example.com,HR,65000,Active
